@@ -1,5 +1,5 @@
 /*
-   HOPAPCU HOMEPAGE JAVASCRIPT
+   HOPACUM HOMEPAGE JAVASCRIPT
    Handles: fade-in animations, mobile menu, partners carousel
 */
 
