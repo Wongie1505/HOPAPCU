@@ -98,7 +98,7 @@ if (orderForm) {
       const data = await response.json();
 
       if (response.ok) {
-        alert("Success! Your order has been submitted. We'll contact you shortly.");
+        window.location.href = "../thank-you.html";
         orderForm.reset();
         orderModal.classList.remove('show');
       } else {

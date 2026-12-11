@@ -59,7 +59,7 @@ if (contactForm) {
       const data = await response.json();
 
       if (response.ok) {
-        alert("Success! Your message has been sent. We'll contact you shortly.");
+        window.location.href = "../thank-you.html";
         contactForm.reset();
       } else {
         document.getElementById("formStatus").textContent = "Error: " + (data.message || "Something went wrong");

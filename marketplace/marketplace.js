@@ -112,7 +112,7 @@ orderForm.addEventListener('submit', async (e) => {
     const data = await response.json();
 
     if (response.ok) {
-      alert("Success! Your order has been submitted. We'll contact you shortly to confirm.");
+      window.location.href = "../thank-you.html";
       orderForm.reset();
       modal.classList.remove('show');
     } else {
